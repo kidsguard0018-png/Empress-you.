@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Chandni ❤️</title>
+
+<style>
+body{
+  margin:0;
+  padding:0;
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background: radial-gradient(circle at top, #2b0000, #000);
+  font-family: 'Segoe UI', sans-serif;
+  color:white;
+}
+
+.container{
+  position:relative;
+  z-index:2;
+  max-width:90%;
+  animation: fadeIn 3s ease-in-out;
+}
+
+h1{
+  font-size:40px;
+  color:#ff4d6d;
+  text-shadow:0 0 20px #ff1a4d;
+}
+
+p{
+  font-size:20px;
+  line-height:1.6;
+}
+
+.signature{
+  margin-top:30px;
+  font-size:18px;
+  color:#ff99aa;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🌹 Chandni 🌹</h1>
+  <p>
+    Jaise har rang ka gulab apni khushboo se mehka deta hai,<br>
+    Waise hi tum meri zindagi ke har lamhe ko rangeen bana deti ho.<br><br>
+    Tum sirf ek naam nahi...<br>
+    Meri duniya ka sabse khoobsurat ehsaas ho 💖<br><br>
+    Agar mujhse koi galti hui ho,<br>
+    To chalo phir se ek nayi shuruaat karte hain... 🌹
+  </p>
+
+  <div class="signature">
+    Ye surprise sirf tumhare liye banaya gaya hai ❤️
+  </div>
+</div>
+
+<script>
+function createRose(){
+  const rose = document.createElement("div");
+  rose.innerHTML="🌹";
+  rose.style.position="fixed";
+  rose.style.top="-50px";
+  rose.style.left=Math.random()*window.innerWidth+"px";
+  rose.style.fontSize=(20+Math.random()*30)+"px";
+  rose.style.zIndex="1";
+  rose.style.transition="transform 6s linear, opacity 6s linear";
+  rose.style.pointerEvents="none";
+
+  document.body.appendChild(rose);
+
+  setTimeout(()=>{
+    rose.style.transform="translateY("+window.innerHeight+"px)";
+    rose.style.opacity="0";
+  },50);
+
+  setTimeout(()=>{
+    rose.remove();
+  },6000);
+}
+
+setInterval(createRose,400);
+</script>
+
+</body>
+  </html>
